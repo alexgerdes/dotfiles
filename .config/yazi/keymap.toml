@@ -11,3 +11,8 @@ desc = "Show Git file changes"
 [[mgr.prepend_keymap]]
 on = "<C-p>"
 run = "shell -- qlmanage -p %s"
+
+[[mgr.prepend_keymap]]
+on   = [ "g", "v" ]
+run  = "shell --orphan -- code -r %s"
+desc = "Open in VS Code (reuse window)"
