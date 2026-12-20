@@ -5,8 +5,8 @@ hash = "41dc37a724b2afd21da4f1ea6c1182d8"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:full-border"
-rev = "4dc7f1b"
-hash = "f281261ff04ad7ec867c3f802a50835f"
+rev = "67cefda"
+hash = "17ebde15c4349f90aedbc45984b98db2"
 
 [[plugin.deps]]
 use = "llanosrocas/yaziline"
@@ -15,30 +15,30 @@ hash = "ceeb45e796faf0d9eed10831ffec7701"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:vcs-files"
-rev = "4dc7f1b"
-hash = "853240b2454c93a93fd03fc9fd7e06e8"
+rev = "67cefda"
+hash = "4f2a05edce73aef2bceb2ee2c134c8f2"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:git"
-rev = "4dc7f1b"
-hash = "5bb0bfab901d3601c370eafdd66edd31"
+rev = "67cefda"
+hash = "347cc6b190eb0c2fd60513cc7ae37412"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:smart-enter"
-rev = "4dc7f1b"
+rev = "67cefda"
 hash = "187cc58ba7ac3befd49c342129e6f1b6"
 
 [[flavor.deps]]
 use = "yazi-rs/flavors:catppuccin-mocha"
-rev = "20b47bf"
-hash = "ce320f877fe709b189433941aba747c4"
+rev = "4c8d706"
+hash = "57d33c9c6107017bf8afc8df186356c5"
 
 [[flavor.deps]]
 use = "yazi-rs/flavors:catppuccin-latte"
-rev = "20b47bf"
-hash = "273ee53369ccfbf7feb9b0c65e387ed8"
+rev = "4c8d706"
+hash = "f4044a93fcd86ac34f170f9f69d40a2"
 
 [[flavor.deps]]
 use = "gosxrgxx/flexoki-light"
-rev = "1b1e677"
-hash = "a80630a255909a511aba8a98d115bc15"
+rev = "55e3fc5"
+hash = "7eca1cc36b7e140340ce4759ee381ca2"
