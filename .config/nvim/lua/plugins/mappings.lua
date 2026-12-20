@@ -12,6 +12,8 @@ return {
           -- Smart files picker
           ["<leader><space>"] = { ":lua Snacks.picker.smart()<CR>", desc = "Smart find files" },
           ["<leader>xw"] = { "<cmd>TrimTrailingWhitespace<CR>", desc = "Trim trailing whitespace" },
+          -- Save using Cmd-S (macOS)
+          ["<D-s>"] = { "<cmd>w<CR>", desc = "Save file" },
 
           -- Notes: named groups are registered with which-key by AstroCore.
           ["<Leader>N"] = { desc = "Notes" },
@@ -42,6 +44,8 @@ return {
           -- ':' preserves the visual selection as the command's range.
           ["<Leader>Nli"] = { ":Obsidian link<CR>", desc = "Link selected text to note" },
           ["<Leader>Nln"] = { ":Obsidian link_new<CR>", desc = "Create linked note from selection" },
+          -- Save using Cmd-S (macOS)
+          ["<D-s>"] = { "<Esc>:w<CR>", desc = "Save file" },
         },
         i = {
           -- Fix Alt accent keys in MacOS
@@ -49,8 +53,9 @@ return {
           ["<M-`>"] = { "<C-k>`" },
           ["<M-i>"] = { "<C-k>^" },
           ["<M-u>"] = { "<C-k>:" },
-          -- Save using Ctrl-S
+          -- Save using Ctrl-S / Cmd-S
           ["<C-s>"] = { "<C-o>:w<CR>", desc = "Save file" },
+          ["<D-s>"] = { "<C-o>:w<CR>", desc = "Save file" },
         },
       },
     },
